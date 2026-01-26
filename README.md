@@ -1,4 +1,4 @@
-# packet-analysis
+# Network and Endpoint investigations!
 Series of malware PCAP analyses showcasing network forensics, C2 detection, and blue-team investigation workflows.
 
 This repository contains a series of end-to-end network traffic analyses based on real malware infection PCAPs published on malware-traffic-analysis.net.
